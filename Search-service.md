@@ -1,7 +1,7 @@
 
 The JNCC Website search is powered by a hosted ElasticSearch service.
 
-The ES service has a single index, called `main`, that powers the Website search as well as the Datahub search. The index is populated with Datahub content via Topcat, and general website content from Umbraco.
+The ES service has a single index, called `main`, which powers the Website search as well as the Datahub search. The index is populated with Datahub content via Topcat, and general website content from Umbraco.
 
 To get all the results:
 
@@ -17,7 +17,7 @@ To match on the `title` field:
       "query": { "match": { "title": "monitoring" }
     }
 
-To insert an entry:
+To insert an entry into the index:
 
     POST /main/_doc/
     {
